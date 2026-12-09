@@ -1,0 +1,16 @@
+{
+    "name": "apercu-contraste",
+    "displayName": "Aperçu du contraste",
+    "publisher": "esme-dev",
+    "version": "0.0.1",
+    "engines": {"vscode": "^1.80.0"},
+    "main": "./dist/extension.js",
+    "contributes": {
+        "commands": [
+        {
+            "command": "apercuContraste.ouvrir",
+            "title": "Aperçu du contraste : ouvrir"
+        }
+        ]
+    }
+}

@@ -1,0 +1,21 @@
+{
+  "name": "contraste-couleurs",
+  "version": "1.0.0",
+  "description": "Calcule le contraste entre deux couleurs et dit si un texte est lisible (règles WCAG).",
+  "main": "src/index.js",
+  "bin": {
+    "contraste": "bin/contraste.js"
+  },
+  "files": ["src", "bin", "README.md", "LICENSE"],
+  "scripts": {
+    "test": "node --test",
+    "build:extension": "esbuild extension/extension.js --bundle --platform=node --format=cjs --external:vscode --outfile=extension/dist/extension.js"
+  },
+  "keywords": ["contraste", "couleurs", "accessibilité", "wcag", "contrast", "a11y"],
+  "author": "esme-dev",
+  "license": "MIT",
+  "type": "module",
+  "devDependencies": {
+    "esbuild": "^0.28.2"
+  }
+}

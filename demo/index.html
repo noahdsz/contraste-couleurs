@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="fr">
+    <head>
+        <meta charset="UTF-8">
+        <title>Contraste de couleurs</title>
+    </head>
+    <body>
+        <h1>Contraste de couleurs</h1>
+
+        <p>Couleur du texte : <input type="color" id="texte" value="#f0f078"></p>
+        <p>Couleur du fond : <input type="color" id="fond" value="#1e3c78"></p>
+
+        <p id="resultat"></p>
+        <div id="carte"></div>
+
+        <script type="module">
+            import {verdict, apercu} from "../src/index.js";
+
+            const champTexte = document.getElementById("texte");
+            const champFond = document.getElementById("fond");
+            const resultat = document.getElementById("resultat");
+            const carte = document.getElementById("carte");
+
+            function mettreAJour() {
+                const fiche = verdict(champTexte.value, champFond.value);
+                resultat.textContent = 
+                    "Contraste : " + fiche.ratio + 
+                    " | Texte normal (AA) : " + (fiche.texteNormalAA ? "oui" : "non");
+              
+                carte.innerHTML = apercu(champTexte.value, champFond.value);
+            }
+
+            champTexte.addEventListener("input", mettreAJour);
+            champFond.addEventListener("input", mettreAJour);
+            mettreAJour();
+        </script>
+    </body>
+</html>
