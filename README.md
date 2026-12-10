@@ -2,6 +2,8 @@
 
 Un petit outil pour calculer le contraste entre deux couleurs et savoir si un texte est lisible, selon les règles d'accessibilité WCAG.
 
+**[Essayer la démo en ligne](https://noahdsz.github.io/contraste-couleurs/)**
+
 Il s'utilise de trois façons : dans ton code, dans le terminal, ou dans VS Code.
 
 ## Ce que ça fait
@@ -114,7 +116,7 @@ Lancer les tests :
 npm test
 ```
 
-Essayer la démo : ouvre `demo/index.html` avec l'extension Live Server de VS Code.
+Essayer la démo en local : ouvre `demo/index.html` avec l'extension Live Server de VS Code.
 
 Fabriquer le fichier d'installation de l'extension :
 
