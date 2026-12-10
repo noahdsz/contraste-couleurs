@@ -17,5 +17,13 @@
   "type": "module",
   "devDependencies": {
     "esbuild": "^0.28.2"
-  }
+  },
+  "repository": {
+  "type": "git",
+  "url": "git+https://github.com/noahdsz/contraste-couleurs.git"
+},
+"homepage": "https://github.com/noahdsz/contraste-couleurs#readme",
+"bugs": {
+  "url": "https://github.com/noahdsz/contraste-couleurs/issues"
+}
 }

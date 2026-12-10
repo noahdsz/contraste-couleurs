@@ -12,5 +12,9 @@
             "title": "Aperçu du contraste : ouvrir"
         }
         ]
-    }
+    },
+    "repository": {
+  "type": "git",
+  "url": "git+https://github.com/noahdsz/contraste-couleurs.git"
+}
 }
