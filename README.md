@@ -66,7 +66,7 @@ Une extension ouvre une petite fenêtre d'aperçu à côté de ton code.
 2. Ouvre la palette de commandes (`Ctrl + Maj + P`) et lance **Aperçu du contraste : ouvrir**.
 3. La fenêtre se met à jour toute seule quand tu changes ta sélection.
 
-Pour l'instant, l'extension s'installe à partir d'un fichier : voir la section Développement.
+Installe l'extension depuis le [Marketplace de VS Code](https://marketplace.visualstudio.com/items?itemName=noahsz.apercu-contraste), ou cherche « Aperçu du contraste » dans le panneau des extensions.
 
 ## Les fonctions
 
