@@ -1,20 +1,26 @@
 {
-    "name": "apercu-contraste",
-    "displayName": "Aperçu du contraste",
-    "publisher": "esme-dev",
-    "version": "0.0.1",
-    "engines": {"vscode": "^1.80.0"},
-    "main": "./dist/extension.js",
-    "contributes": {
-        "commands": [
-        {
-            "command": "apercuContraste.ouvrir",
-            "title": "Aperçu du contraste : ouvrir"
-        }
-        ]
-    },
-    "repository": {
-  "type": "git",
-  "url": "git+https://github.com/noahdsz/contraste-couleurs.git"
-}
+  "name": "apercu-contraste",
+  "displayName": "Aperçu du contraste",
+  "description": "Sélectionne deux couleurs dans ton code et vois tout de suite leur contraste et si le texte est lisible (règles WCAG).",
+  "publisher": "noahsz",
+  "version": "0.1.0",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/noahdsz/contraste-couleurs.git"
+  },
+  "homepage": "https://github.com/noahdsz/contraste-couleurs#readme",
+  "engines": { "vscode": "^1.80.0" },
+  "categories": ["Other"],
+  "keywords": ["contraste", "couleurs", "accessibilité", "wcag", "a11y"],
+  "main": "./dist/extension.js",
+  "activationEvents": ["onCommand:apercuContraste.ouvrir"],
+  "contributes": {
+    "commands": [
+      {
+        "command": "apercuContraste.ouvrir",
+        "title": "Aperçu du contraste : ouvrir"
+      }
+    ]
+  }
 }
